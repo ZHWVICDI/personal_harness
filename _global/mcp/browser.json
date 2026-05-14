@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--caps=network",
+        "--browser=chromium",
+        "--isolated"
+      ]
+    },
+    "cursor-ide-browser": {
+      "command": "npx",
+      "args": ["-y", "@cursor/ide-browser-mcp"]
+    },
+    "cursor-app-control": {
+      "command": "npx",
+      "args": ["-y", "@cursor/app-control-mcp"]
+    }
+  }
+}

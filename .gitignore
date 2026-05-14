@@ -1,0 +1,21 @@
+# Cursor
+.cursor/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Node (if applicable)
+node_modules/
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
