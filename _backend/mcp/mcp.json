@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "jarp-mcp": {
+      "command": "npx",
+      "args": ["-y", "jarp-mcp"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "D:\\IPJ\\PJ"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--caps=network",
+        "--browser=chromium",
+        "--isolated"
+      ]
+    },
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "mongodb-mcp-server"]
+    },
+    "elasticsearch": {
+      "command": "uvx",
+      "args": ["--python", "D:\\app\\python\\python.exe", "elasticsearch-mcp-server-es7"],
+      "env": {
+        "ELASTICSEARCH_HOSTS": "https://localhost:9200",
+        "ELASTICSEARCH_USERNAME": "elastic",
+        "ELASTICSEARCH_PASSWORD": "<YOUR_ES_PASSWORD>",
+        "VERIFY_CERTS": "false",
+        "DISABLE_HIGH_RISK_OPERATIONS": "true"
+      }
+    }
+  }
+}
