@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jvmsrc": {
+      "command": "npx",
+      "args": ["-y", "jvmsrc", "mcp"]
+    }
+  }
+}

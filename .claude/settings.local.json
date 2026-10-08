@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "WebSearch",
+      "WebFetch(domain:mcpservers.org)",
+      "WebFetch(domain:github.com)",
+      "Read(//c/Users/qj/.claude/skills/find-skill/**)",
+      "Bash(bash scripts/install-skill.sh \"brainstorming\")",
+      "Bash(bash scripts/install-skill.sh brainstorming)",
+      "Bash(bash scripts/install-skill.sh --dry-run brainstorming)",
+      "Bash(bash scripts/install-skill.sh obra/superpowers/brainstorming)",
+      "Bash(bash scripts/install-skill.sh \"https://skills.sh/obra/superpowers/brainstorming\")",
+      "Bash(bash scripts/install-skill.sh obra/superpowers)",
+      "Bash(bash scripts/install-skill.sh obra/superpowers --name brainstorming)",
+      "Bash(git clone *)",
+      "Bash(mkdir -p C:/Users/qj/.claude/skills/brainstorming)",
+      "Bash(cp C:/Users/qj/AppData/Local/Temp/obra-superpowers/skills/brainstorming/SKILL.md C:/Users/qj/.claude/skills/brainstorming/SKILL.md)"
+    ]
+  }
+}
